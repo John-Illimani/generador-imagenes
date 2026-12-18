@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "render_imagenes.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "render_imagenes.py"
+    }
+  ]
+}
